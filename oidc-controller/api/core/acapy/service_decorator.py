@@ -4,7 +4,7 @@ from ..models import FrozenModel
 
 
 class ServiceDecorator(FrozenModel):
-    # https://github.com/hyperledger/aries-rfcs/tree/main/features/0056-service-decorator
+    # https://github.com/decentralized-identity/aries-rfcs/tree/main/features/0056-service-decorator
     recipient_keys: list[str] | None = Field(default=None, alias="recipientKeys")
     routing_keys: list[str] | None = Field(default=None, alias="routingKeys")
     service_endpoint: str | None = Field(default=None, alias="serviceEndpoint")

@@ -41,7 +41,7 @@ Below are some abbreviations that are used throughout this document.
 | VC Presentation Response | A response made by an IdentityWallet presenting the credentials requested back to a OP                                                                                                          |
 | ID Token                 | An OIDC identity token emitted by an OP on successful authentication                                                                                                                            |
 | IAM                      | Identity and Access Management                                                                                                                                                                  |
-| DIDComm                  | An emerging messaging protocol based on DID infrastructure, see [here](https://github.com/hyperledger/aries-rfcs/tree/main/concepts/0005-didcomm) for more details                            |
+| DIDComm                  | An emerging messaging protocol based on DID infrastructure, see [here](https://github.com/decentralized-identity/aries-rfcs/tree/main/concepts/0005-didcomm) for more details                            |
 | IW                       | IdentityWallet                                                                                                                                                                                  |
 | VC-PR                    | Verifiable Credential Presentation Request                                                                                                                                                      |
 | VC-P                     | Verifiable Credential Presentation                                                                                                                                                              |
@@ -69,7 +69,7 @@ Below depicts a high level component diagram this integration features
 
 Note - The above diagram has been modified from [this](https://openid.net/specs/openid-connect-core-1_0.html#Overview) diagram from the OpenID Connect specification.
 
-As the above diagram indicates, DID Communication (DIDComm) is used as the messaging protocol between the OP and IW. DIDComm, is an emerging messaging protocol that is being incubated and developed under the [Hyperledger Aries Project](https://www.hyperledger.org/projects/aries) with much of the current protocol documentation residing under the [Aries RFC repository](https://github.com/hyperledger/aries-rfcs). This messaging protocol is used as the medium for the OP to communicate with the IW.
+As the above diagram indicates, DID Communication (DIDComm) is used as the messaging protocol between the OP and IW. DIDComm, is an emerging messaging protocol that is being developed at the [Decentralized Identity Foundation](https://identity.foundation) (DIF), with much of the current protocol documentation residing in the [Aries RFC repository](https://github.com/decentralized-identity/aries-rfcs). This messaging protocol is used as the medium for the OP to communicate with the IW.
 
 ## Integration Sequence Diagram
 
@@ -161,7 +161,7 @@ A verifiable credential presentation request configuration, takes the following 
 ```
 
 
-This data model is inspired by that is defined and used in the [Hyperledger Indy](https://www.hyperledger.org/projects/hyperledger-indy) project for [proof requests](https://hyperledger-indy.readthedocs.io/projects/sdk/en/latest/docs/design/002-anoncreds/README.html).
+This data model is inspired by that is defined and used in the [Hyperledger Indy](https://www.lfdecentralizedtrust.org/projects/hyperledger-indy) project for [proof requests](https://hyperledger-indy.readthedocs.io/projects/sdk/en/latest/docs/design/002-anoncreds/README.html).
 
 - `id` : The identifier for the presentation configuration.
 - `subject_identifier` : See [here](#subject-identifer-mapping) for further details on the purpose of this field.
@@ -211,12 +211,12 @@ Return : 404 Not Found
 
 ### Verifiable Credential Presentation DIDComm Messages
 
-The DIDComm protocol applicable to this integration is the [present proof protocol](https://github.com/hyperledger/aries-rfcs/tree/main/features/0037-present-proof)
+The DIDComm protocol applicable to this integration is the [present proof protocol](https://github.com/decentralized-identity/aries-rfcs/tree/main/features/0037-present-proof)
 
 For more background into DIDComm please refer to the following links
-    - [DIDComm](https://github.com/hyperledger/aries-rfcs/tree/main/concepts/0005-didcomm)
-    - [DIDComm Message Anatomy](https://github.com/hyperledger/aries-rfcs/tree/main/concepts/0021-didcomm-message-anatomy)
-    - [DIDComm Message Decorators](https://github.com/hyperledger/aries-rfcs/tree/main/concepts/0011-decorators)
+    - [DIDComm](https://github.com/decentralized-identity/aries-rfcs/tree/main/concepts/0005-didcomm)
+    - [DIDComm Message Anatomy](https://github.com/decentralized-identity/aries-rfcs/tree/main/concepts/0021-didcomm-message-anatomy)
+    - [DIDComm Message Decorators](https://github.com/decentralized-identity/aries-rfcs/tree/main/concepts/0011-decorators)
 
 The OP when presented with a valid OIDC VC-AuthN request will generate a verifiable credential presentation request from the configuration referenced in the request.
 
@@ -244,7 +244,7 @@ The OP when presented with a valid OIDC VC-AuthN request will generate a verifia
 }
 ```
 
-Note - The above request should use the [signed envelope](https://github.com/hyperledger/aries-rfcs/tree/main/features/0066-non-repudiable-cryptographic-envelope) format, where by the signer should be the public DID of the OP. This signed envelope should then be formatted to the defined URL format (TBA).
+Note - The above request should use the [signed envelope](https://github.com/decentralized-identity/aries-rfcs/tree/main/features/0066-non-repudiable-cryptographic-envelope) format, where by the signer should be the public DID of the OP. This signed envelope should then be formatted to the defined URL format (TBA).
 
 **Example Presentation From IW**
 
@@ -265,7 +265,7 @@ Note - The above request should use the [signed envelope](https://github.com/hyp
 }
 ```
 
-Note - the above response should use the [encryption envelope](https://github.com/hyperledger/aries-rfcs/tree/main/features/0019-encryption-envelope) format, using the `~service` decorator from the request to [prepare](https://github.com/hyperledger/aries-rfcs/blob/main/features/0056-service-decorator/README.md) the encrypted content.
+Note - the above response should use the [encryption envelope](https://github.com/decentralized-identity/aries-rfcs/tree/main/features/0019-encryption-envelope) format, using the `~service` decorator from the request to [prepare](https://github.com/decentralized-identity/aries-rfcs/blob/main/features/0056-service-decorator/README.md) the encrypted content.
 
 ### VC-AuthN Response
 

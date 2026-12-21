@@ -318,7 +318,7 @@ indication of this will also be logged
 
 ## ConfigMap Based Overrides
 
-By default the QR page shown to users uses OpenWallet branding users
+By default the QR page shown to users uses neutral placeholder branding. Users
 are capable of overriding any of these files using a custom ConfigMap.
 
 A custom configmap overriding any of the HTML files in [html-templates](../html-templates/) can be used to customize the UI. The keys to be used to override each html component are:
@@ -351,7 +351,8 @@ These files will override the existing files seen in
 ## Complete Directory Overrides
 
 In addition, to allow for more flexibility users are welcome to build
-an image based on `ghcr.io/openwallet-foundation/acapy-vc-authn-oidc`
+an image based on `ghcr.io/digital-credential-frameworks/acapy-vc-authn-oidc`
+(or, for releases up to 2.5.0, `ghcr.io/openwallet-foundation/acapy-vc-authn-oidc`)
 mounting their complete directory with new assets.
 
 To inform the oidc controller of this new directory update

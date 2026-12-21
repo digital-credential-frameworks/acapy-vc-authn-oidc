@@ -1,13 +1,7 @@
 <template>
-  <header class="owf-header d-flex align-items-center px-4 py-2">
-    <a href="https://openwallet.foundation">
-      <img
-        src="~/assets/images/OpenWallet_Foundation_Logo_Color.svg"
-        alt="OpenWallet Foundation Logo"
-        height="56"
-      />
-    </a>
-    <h1 class="fw-bold mb-0 ms-3">VC-AuthN OIDC Demo</h1>
+  <header class="app-header d-flex align-items-center px-4 py-2">
+    <!-- TODO: Add the ACA-Py or DCF logo here when one is available. -->
+    <h1 class="fw-bold mb-0">VC-AuthN OIDC Demo</h1>
     <div class="ms-auto">
       <button
         v-if="!loggedIn"

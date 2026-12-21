@@ -2,7 +2,7 @@
 name = "acapy-vc-authn-oidc"
 version = "2.5.0"
 description = "Verifiable Credential Identity Provider for OpenID Connect."
-authors = [ { name = "OpenWallet Foundation" } ]
+authors = [ { name = "Digital Credential Frameworks" } ]
 license = "Apache-2.0"
 readme = "README.md"
 classifiers = [
@@ -10,7 +10,7 @@ classifiers = [
             "License :: OSI Approved :: Apache Software License",
 	        "Operating System :: OS Independent",
 ]
-repository = "https://github.com/openwallet-foundation/acapy-vc-authn-oidc"
+repository = "https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc"
 
 [tool.poetry]
 package-mode = false

@@ -1,8 +1,8 @@
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![unit-tests](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/actions/workflows/controller_unittests.yml/badge.svg?branch=main&event=push)](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/actions/workflows/controller_unittests.yml) [![Coverage Status](https://coveralls.io/repos/github/openwallet-foundation/acapy-vc-authn-oidc/badge.svg?branch=main)](https://coveralls.io/github/openwallet-foundation/acapy-vc-authn-oidc?branch=main)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) [![unit-tests](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/actions/workflows/controller_unittests.yml/badge.svg?branch=main&event=push)](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/actions/workflows/controller_unittests.yml) [![Coverage Status](https://coveralls.io/repos/github/digital-credential-frameworks/acapy-vc-authn-oidc/badge.svg?branch=main)](https://coveralls.io/github/digital-credential-frameworks/acapy-vc-authn-oidc?branch=main)
 
 # Verifiable Credential Authentication with OpenID Connect (VC-AuthN OIDC)
 
-Verifiable Credential Identity Provider for OpenID Connect.
+Verifiable Credential Identity Provider for OpenID Connect. Part of [Digital Credential Frameworks](https://github.com/digital-credential-frameworks) (DCF), an LF Decentralized Trust project.
 
 See [here](/docs/README.md) for background into how this integration is defined.
 
