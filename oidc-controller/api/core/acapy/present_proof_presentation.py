@@ -10,7 +10,7 @@ from ..models import FrozenModel
 
 
 class PresentationRequestMessage(FrozenModel):
-    # https://github.com/hyperledger/aries-rfcs/blob/main/features/0037-present-proof/README.md#presentation
+    # https://github.com/decentralized-identity/aries-rfcs/blob/main/features/0037-present-proof/README.md#presentation
     id: str = Field(alias="@id")
     type: str = Field(
         "https://didcomm.org/present-proof/2.0/request-presentation",

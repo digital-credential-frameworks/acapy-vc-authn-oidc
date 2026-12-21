@@ -67,7 +67,7 @@ env:
 
 jobs:
   publish_image:
-    if: github.repository_owner == 'openwallet-foundation'
+    if: github.repository_owner == 'digital-credential-frameworks'
     strategy:
       fail-fast: false
 

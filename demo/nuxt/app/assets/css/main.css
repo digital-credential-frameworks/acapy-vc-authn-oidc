@@ -1,27 +1,27 @@
 :root {
-  --owf-primary: rgb(0, 148, 255);
-  --owf-dark: rgb(10, 20, 47);
-  --owf-gold: #fcba19;
+  --app-primary: rgb(0, 148, 255);
+  --app-dark: rgb(10, 20, 47);
+  --app-gold: #fcba19;
 }
 
-.owf-header {
+.app-header {
   background-color: #ffffff;
-  border-bottom: 2px solid var(--owf-gold);
+  border-bottom: 2px solid var(--app-gold);
 }
 
-.owf-header h1 {
+.app-header h1 {
   font-size: 1.15rem;
-  color: var(--owf-dark);
+  color: var(--app-dark);
 }
 
-.owf-footer {
-  background-color: var(--owf-dark);
-  border-top: 2px solid var(--owf-gold);
+.app-footer {
+  background-color: var(--app-dark);
+  border-top: 2px solid var(--app-gold);
 }
 
 .btn-primary {
-  background-color: var(--owf-primary);
-  border-color: var(--owf-primary);
+  background-color: var(--app-primary);
+  border-color: var(--app-primary);
 }
 
 .btn-primary:hover {
@@ -29,7 +29,7 @@
   border-color: rgb(0, 125, 215);
 }
 
-.owf-footer a:hover {
+.app-footer a:hover {
   text-decoration: underline !important;
 }
 

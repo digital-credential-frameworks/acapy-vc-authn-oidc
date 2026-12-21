@@ -1,9 +1,9 @@
 <template>
   <div class="d-flex flex-column min-vh-100">
-    <OWFHeader />
+    <AppHeader />
     <main class="flex-grow-1">
       <slot />
     </main>
-    <OWFFooter />
+    <AppFooter />
   </div>
 </template>

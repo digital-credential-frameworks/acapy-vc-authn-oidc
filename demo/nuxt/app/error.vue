@@ -1,6 +1,6 @@
 <template>
   <div class="d-flex flex-column min-vh-100">
-    <OWFHeader />
+    <AppHeader />
     <main class="flex-grow-1">
       <div class="container py-5 text-center">
         <div class="card mx-auto" style="max-width: 600px">
@@ -21,7 +21,7 @@
         </div>
       </div>
     </main>
-    <OWFFooter />
+    <AppFooter />
   </div>
 </template>
 

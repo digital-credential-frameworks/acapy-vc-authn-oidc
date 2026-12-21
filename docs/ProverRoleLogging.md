@@ -1,6 +1,6 @@
 # Prover Role Logging
 
-This document describes the prover role logging functionality added in [PR #928](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/pull/928)
+This document describes the prover role logging functionality added in [PR #928](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/pull/928)
 
 ## Overview
 
@@ -387,13 +387,13 @@ Potential improvements to prover-role functionality include:
 
 ## References
 
-- **GitHub Issue**: [#898 - Enhance logging for prover-role](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/issues/898)
-- **Pull Request**: [#928 - Logging for prover role](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/pull/928)
-- **Bootstrap Script**: [PR #917 - Bootstrap script for trusted verifier credentials](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/pull/917)
+- **GitHub Issue**: [#898 - Enhance logging for prover-role](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/issues/898)
+- **Pull Request**: [#928 - Logging for prover role](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/pull/928)
+- **Bootstrap Script**: [PR #917 - Bootstrap script for trusted verifier credentials](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/pull/917)
 
 ## Support
 
 For questions or issues:
-- Open an issue on [GitHub](https://github.com/openwallet-foundation/acapy-vc-authn-oidc/issues)
+- Open an issue on [GitHub](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/issues)
 - Review existing discussions in issue #898
-- Contact the maintainers via the OpenWallet Foundation
+- Contact the maintainers on the [LF Decentralized Trust Discord server](https://discord.lfdecentralizedtrust.org)

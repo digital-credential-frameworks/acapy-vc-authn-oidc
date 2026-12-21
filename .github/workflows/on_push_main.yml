@@ -19,7 +19,7 @@ on:
 jobs:
   build-controller:
     name: "Build ACAPy VC-AuthN"
-    if: github.repository_owner == 'openwallet-foundation'
+    if: github.repository_owner == 'digital-credential-frameworks'
     uses: ./.github/workflows/publish.yml
     with:
       ref: ${{ inputs.ref }}
@@ -30,7 +30,7 @@ jobs:
 
   build-agent:
     name: "Build ACA-Py Agent"
-    if: github.repository_owner == 'openwallet-foundation'
+    if: github.repository_owner == 'digital-credential-frameworks'
     uses: ./.github/workflows/publish.yml
     with:
       ref: ${{ inputs.ref }}

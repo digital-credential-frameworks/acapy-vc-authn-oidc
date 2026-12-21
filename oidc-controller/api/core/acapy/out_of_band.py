@@ -15,7 +15,7 @@ class OutOfBandPresentProofAttachment(FrozenModel):
 
 
 class OutOfBandMessage(FrozenModel):
-    # https://github.com/hyperledger/aries-rfcs/blob/main/features/0434-outofband
+    # https://github.com/decentralized-identity/aries-rfcs/blob/main/features/0434-outofband
     id: str = Field(alias="@id")
     type: str = Field(
         default="https://didcomm.org/out-of-band/1.1/invitation",
